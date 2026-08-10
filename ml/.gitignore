@@ -163,3 +163,8 @@ desktop.ini
 # =====================================================
 .cache/
 .cache-loader/
+# Self-learning runtime data
+learning_data/incoming/*.csv
+learning_data/processed/*.csv
+learning_data/scheduler_state.json
+learning_data/archive/*.csv
